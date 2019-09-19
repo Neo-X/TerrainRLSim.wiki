@@ -1,1 +1,1 @@
-Welcome to the TerrainRLSim wiki!
+Welcome to the TerrainRL wiki!
