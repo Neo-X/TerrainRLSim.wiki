@@ -1,7 +1,12 @@
 # Intro
 
-The character file is used to define the configuration of the articulated figure that will be used in the simulation. This include the types of joints, length of links between joints, torque limits, pd gains, muscle insertion locations, pose difference wegiths (DiffWeight), ect.
+The character file is used to define the configuration of the articulated figure that will be used in the simulation. This includes the types of joints, length of links between joints, torque limits, pd gains, muscle insertion locations, pose difference weights (DiffWeight), etc.
 
+- AttachX: is the delta X location the joint should be created relative to the parent node.
+- AttachThetaX: is the delta X rotation the joint should be created relative to the parent node.
+- LimLow0: Rotation limits for the joint.
+
+- Param0: Is the first parameter provided to the system to define how to render the link. For example, this is usually for a rectangular prism and the first argument is the X width of the prism.
 ## Example
 ```
 {
