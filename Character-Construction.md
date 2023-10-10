@@ -11,7 +11,7 @@ The character files are stored under data/characters. To run a simulation, each 
 
 ## Character file
 
-For example, to construct a full-body humanoid, the [character](https://github.com/Neo-X/TerrainRLSim/blob/master/data/characters/humanoid3d_colourful2.txt) file defines the following information:
+For example, to construct a full-body humanoid, the [character file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/characters/humanoid3d_colourful2.txt) defines the following information:
 - Skeleton: configuration of the articulated figure
   - Type: rotation type of the joint, choose from none, spherical, revolute, etc. 
   - Parent: the ID of the parent joint
@@ -36,3 +36,17 @@ For example, to construct a full-body humanoid, the [character](https://github.c
   - Kd: Derivative gain
   - TargetTheta0: Not supported, set as 0
   - UseWorldCoord: Not supported, set as 0
+
+## State file
+For example, for a full-body humanoid, the [state file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/states/humanoid3d_sim_walk_state_wrist.txt) defines the following information:
+- Pose: the initial pose of the character at the beginning of the simulation, data derived from the mocap clips without time information
+- Vel: the initial velocities of the joints
+
+## Controller file
+For example, for a full-body humanoid, the [controller file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/controllers/humanoid3d/mocap_step_ctrl0.txt) defines the following information:
+- ClusterMotions: whether to cluster mocap clips
+- ClusterDist: distance value used to cluster mocap clips in file [MocapStepController.cpp](https://github.com/Neo-X/TerrainRLSim/blob/8fa55f5a62633a4b3b933ad665c008a089ed3f62/anim/MocapStepController.cpp#L631)
+- MotionFiles: paths of mocap data files, for general characters with movement vector as goals, make sure the first half is left turn mocap data, and the second half is right turn
+
+## Mocap Files
+Each mocap data file contains motion clips of the character. For example, for a full-body humanoid, each frame in the [mocap file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/motions/mocap/humanoid3d_walk/0007_Walking001_motion_00001_retargeted.txt) defines a pose of the character at some time point. The first element is the time point, followed by 4 elements defining the position of the root. The rest are quaternions which define the rotation of each joint.
