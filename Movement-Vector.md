@@ -2,7 +2,7 @@ To modify the goal for LLC from Footstep Plan to Movement Vector, new scenario, 
 
 # Scenario
 Files `ScenarioExpImitateMV.cpp` and `ScenarioImitateEval.cpp` were created to support movement vector. The dependency is shown in the figure below.
-![scenario](https://github.com/Neo-X/TerrainRLSim/assets/76809909/b1df01c6-6cb1-4a77-a494-58131b51356b)
+<img src="https://github.com/Neo-X/TerrainRLSim/assets/76809909/b1df01c6-6cb1-4a77-a494-58131b51356b" width="650" height="550">
 
 The following features were modified or added:
 - [Reward function](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L27): goal movement vector and actual movement vector are compared [here](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L189-L218) to calculate the error
