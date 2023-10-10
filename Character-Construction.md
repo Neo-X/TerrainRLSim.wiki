@@ -9,7 +9,7 @@ The character files are stored under data/characters. To run a simulation, each 
 - motion file: in file data/motions, stores some mocap data
 - mocap files: in file data/motions/mocap, stores all mocap data, the path specified in the controller file
 
-## Character file
+## Character File
 
 For example, to construct a full-body humanoid, the [character file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/characters/humanoid3d_colourful2.txt) defines the following information:
 - Skeleton: configuration of the articulated figure
@@ -37,7 +37,7 @@ For example, to construct a full-body humanoid, the [character file](https://git
   - TargetTheta0: Not supported, set as 0
   - UseWorldCoord: Not supported, set as 0
 
-## State file
+## State File
 For example, for a full-body humanoid, the [state file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/states/humanoid3d_sim_walk_state_wrist.txt) defines the following information:
 - Pose: the initial pose of the character at the beginning of the simulation, data derived from the mocap clips without time information
 - Vel: the initial velocities of the joints
@@ -52,3 +52,6 @@ For example, for a full-body humanoid, the [controller file](https://github.com/
 Each mocap data file contains motion clips of the character. For example, for a full-body humanoid, each frame in the [mocap file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/motions/mocap/humanoid3d_walk/0007_Walking001_motion_00001_retargeted.txt) defines a pose of the character at some time point. 
 
 The first element is the time point, followed by 4 elements defining the position of the root. The rest are quaternions which define the rotation of each joint.
+
+## Motion File
+Not important. Copy and paste a mocap data file.
