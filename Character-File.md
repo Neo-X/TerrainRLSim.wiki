@@ -1,6 +1,11 @@
 # Intro
 
-The character file is used to define the configuration of the articulated figure that will be used in the simulation. This includes the types of joints, length of links between joints, torque limits, pd gains, muscle insertion locations, pose difference weights (DiffWeight), etc.
+The character file is used to define the configuration of the articulated figure that will be used in the simulation. This includes the types of joints, length of links between joints, torque limits, pd gains, muscle insertion locations, pose difference weights (DiffWeight), etc. The character files are stored under `data/characters`. To run a simulation, each character file needs to have its own:
+
+* state file: in file data/states, defines the initial pose and velocity
+* controller file: in file data/controllers, stores the paths to mocap data
+* motion file: in file data/motions, stores some mocap data
+* mocap files: in file data/motions/mocap, stores all mocap data, the path specified in the controller file
 
 - AttachX: is the delta X location the joint should be created relative to the parent node.
 - AttachThetaX: is the delta X rotation the joint should be created relative to the parent node.
