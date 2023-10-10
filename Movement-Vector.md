@@ -12,3 +12,12 @@ The following features were modified or added:
 - Movement vector updated in the function [UpdateMovementVector](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L451C17-L451C17), with function [CalcPerlinNoise](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L613) to calculate the next movement vectors with Perlin noise
 
 - Apply movement vector to `GeneralMVController3D` and `MocapMVController` in the function [ApplyMovementVector](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L706)
+
+# Character Controller
+File [GeneralMVController3D](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/hlc_original/sim/GeneralMVController3D.cpp) was created to support movement vector. The dependency is shown in the figure below:
+
+![controller](https://github.com/Neo-X/TerrainRLSim/assets/76809909/5044842f-118e-4111-ab53-b49982aa5999)
+
+
+The following features were modified or added:
+
