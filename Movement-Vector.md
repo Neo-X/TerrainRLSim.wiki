@@ -7,7 +7,7 @@ Files `ScenarioExpImitateMV.cpp` and `ScenarioImitateEval.cpp` were created to s
 The following features were modified or added:
 - [Reward function](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L27): goal movement vector and actual movement vector are compared [here](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L189-L218) to calculate the error
 
-- KinController specified MocapMVController in the function [BuildKinController](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L451C17-L451C17)
+- KinController specified `MocapMVController` in the function [BuildKinController](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L451C17-L451C17)
 
 - Movement vector updated in the function [UpdateMovementVector](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L451C17-L451C17), with function [CalcPerlinNoise](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/scenarios/ScenarioExpImitateMV.cpp#L613) to calculate the next movement vectors with Perlin noise
 
