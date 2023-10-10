@@ -1,0 +1,1 @@
+To modify the goal for LLC from Footstep Plan to Movement Vector, new scenario, character controller, and mocap controller files were created. 
