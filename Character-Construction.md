@@ -49,4 +49,6 @@ For example, for a full-body humanoid, the [controller file](https://github.com/
 - MotionFiles: paths of mocap data files, for general characters with movement vector as goals, make sure the first half is left turn mocap data, and the second half is right turn
 
 ## Mocap Files
-Each mocap data file contains motion clips of the character. For example, for a full-body humanoid, each frame in the [mocap file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/motions/mocap/humanoid3d_walk/0007_Walking001_motion_00001_retargeted.txt) defines a pose of the character at some time point. The first element is the time point, followed by 4 elements defining the position of the root. The rest are quaternions which define the rotation of each joint.
+Each mocap data file contains motion clips of the character. For example, for a full-body humanoid, each frame in the [mocap file](https://github.com/Neo-X/TerrainRLSim/blob/master/data/motions/mocap/humanoid3d_walk/0007_Walking001_motion_00001_retargeted.txt) defines a pose of the character at some time point. 
+
+The first element is the time point, followed by 4 elements defining the position of the root. The rest are quaternions which define the rotation of each joint.
