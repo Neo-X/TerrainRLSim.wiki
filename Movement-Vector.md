@@ -26,5 +26,10 @@ The following features were modified or added:
 - Build a new task for state input to feed into NN in the function [BuildTaskState](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/sim/GeneralMVController3D.cpp#L171) 
 
 # Mocap Controller
+The new MocapMVController is the subclass of KinController. It replaced `FootStep Plan` with `Movement Vector` and removed `Mirror Pose` assumption. The following features were modified or added:
 
+- [eMotionFeature](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/5b6a9328c9e9ff3dd387c7071bb205e2b468bbb7/anim/MocapMVController.h#L10) and also [eMotionFeatureWeights](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/5b6a9328c9e9ff3dd387c7071bb205e2b468bbb7/anim/MocapMVController.h#L62C21-L62C21) are replaced to support goal and actual movement vector comparison. Only `eMotionFeatureAngleDiff` and `eMotionFeatureLength` are being used.
 
+- New way to extract motion features are implemented in the function [ExtractMotionFeatures](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/5b6a9328c9e9ff3dd387c7071bb205e2b468bbb7/anim/MocapMVController.cpp#L493), which builds motion features from mocap clips, and [BuildPoseMotionFeature](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/5b6a9328c9e9ff3dd387c7071bb205e2b468bbb7/anim/MocapMVController.cpp#L541), which build motion features from current character pose.
+
+- distance between two motion features are calculated in the function [CalcMotionFeatureDist](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/5b6a9328c9e9ff3dd387c7071bb205e2b468bbb7/anim/MocapMVController.cpp#L630)
