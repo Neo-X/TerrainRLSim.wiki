@@ -25,6 +25,8 @@ The following features were modified or added:
 
 - Build a new task for state input to feed into NN in the function [BuildTaskState](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/cca038ac5aca9aa7a671820d1e270368c3e124dc/sim/GeneralMVController3D.cpp#L171) 
 
+The new controller has to be added into [TerrainRLCtrlFactory](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/hlc/sim/TerrainRLCtrlFactory.cpp), new type of character controller `eCharCtrlGeneralMV` was added. and function [BuildGeneralMVController3D](https://github.com/GAIDG-Lab/TerrainRLSim_MAMA/blob/5b6a9328c9e9ff3dd387c7071bb205e2b468bbb7/sim/TerrainRLCtrlFactory.cpp#L2769) is used to create the controller. Other functions in the file use the function to create LLC controller for HLC training as well.
+
 # Mocap Controller
 The new MocapMVController is the subclass of KinController. It replaced `FootStep Plan` with `Movement Vector` and removed `Mirror Pose` assumption. The following features were modified or added:
 
